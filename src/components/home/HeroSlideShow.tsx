@@ -48,6 +48,7 @@ export default function HeroSlideShow() {
         </div>
       ))}
 
+      <div className={styles.overlay} />
 
       <button
         type="button"
