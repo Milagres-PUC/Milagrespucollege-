@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import Image from 'next/image';
 import styles from './HeroSection.module.css';
+import HeroSlideShow from './HeroSlideShow';
 import { createClient } from '@/utils/supabase/server';
 
 export default async function HeroSection() {
@@ -17,15 +17,8 @@ export default async function HeroSection() {
 
   return (
     <section className={styles.heroSection}>
-      {/* Background Image using Next/Image for optimization */}
       <div className={styles.bgWrapper}>
-        <Image
-          src="/hero-bg.jpg"
-          alt="Milagres PU College Campus"
-          fill
-          priority
-          style={{ objectFit: 'cover', objectPosition: 'center top' }}
-        />
+        <HeroSlideShow />
         <div className={styles.overlay}></div>
       </div>
 
