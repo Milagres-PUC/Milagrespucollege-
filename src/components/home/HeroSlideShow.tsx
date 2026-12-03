@@ -6,7 +6,7 @@ import styles from './HeroSlideShow.module.css';
 
 const slides = [
   '/slide1.jpg',
-  '/slide2.jpg',
+  '/hero-bg.jpg',
   '/slide3.jpg',
 ];
 
