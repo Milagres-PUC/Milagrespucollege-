@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import styles from './ResultsHighlight.module.css';
 
-const TARGET = 97.4;
+const TARGET = 98;
 
 export default function ResultsHighlight() {
   const ref = useRef<HTMLDivElement>(null);
@@ -35,7 +35,7 @@ export default function ResultsHighlight() {
       <div className={`container ${styles.inner}`}>
         <h2 className={styles.title}>Our Results</h2>
         <div ref={ref} className={styles.badge}>
-          <span className={styles.percent}>{value.toFixed(1)}%</span>
+          <span className={styles.percent}>{Math.round(value)}%</span>
         </div>
         <p className={styles.caption}>II PU Board Examination Result, 2025–26</p>
       </div>

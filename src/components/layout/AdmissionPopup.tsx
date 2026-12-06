@@ -39,7 +39,7 @@ export default function AdmissionPopup() {
       <div className={styles.box} onClick={(e) => e.stopPropagation()}>
         <button className={styles.closeBtn} onClick={close} aria-label="Close">&times;</button>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/admission-handout.jpg" alt="Milagres PU College admission handout" className={styles.img} />
+        <img src="/images/popup/admission-handout.jpg" alt="Milagres PU College admission handout" className={styles.img} />
       </div>
     </div>
   );

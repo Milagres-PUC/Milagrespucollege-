@@ -41,7 +41,7 @@ export default function VerifyOTP() {
       <div className={styles.loginCard}>
         <div className={styles.logoSection}>
           <Image
-            src="/logo.jpg"
+            src="/images/branding/logo.jpg"
             alt="Milagres Logo"
             width={80}
             height={96}

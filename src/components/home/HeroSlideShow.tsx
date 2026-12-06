@@ -5,9 +5,9 @@ import Image from 'next/image';
 import styles from './HeroSlideShow.module.css';
 
 const slides = [
-  '/slide1.jpg',
-  '/hero-bg.jpg',
-  '/slide3.jpg',
+  '/images/home/slide1.jpg',
+  '/images/home/hero-bg.jpg',
+  '/images/home/slide3.jpg',
 ];
 
 export default function HeroSlideShow() {

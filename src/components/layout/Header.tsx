@@ -99,7 +99,7 @@ export default function Header() {
           <div className={styles.logoArea}>
             <Link href="/" className={styles.logoLink}>
               <Image
-                src="/logo.jpg"
+                src="/images/branding/logo.jpg"
                 alt="Milagres PU College Logo"
                 width={80}
                 height={96}

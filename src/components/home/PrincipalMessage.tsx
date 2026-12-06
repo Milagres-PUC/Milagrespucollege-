@@ -9,7 +9,7 @@ export default async function PrincipalMessage() {
 
   const principalName = settings?.principal_name || 'Melwin Dsouza';
   const principalMessage = settings?.principal_message || 'Welcome to Milagres PU College...';
-  const principalPhoto = '/principal.jpg';
+  const principalPhoto = '/images/principal/principal.jpg';
 
   return (
     <section className={styles.principalSection}>
