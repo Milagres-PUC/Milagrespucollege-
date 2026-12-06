@@ -12,6 +12,7 @@ export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [announcements, setAnnouncements] = useState<any[]>([]);
+  const [admissionLink, setAdmissionLink] = useState<string>('');
   const supabase = createClient();
 
   useEffect(() => {
@@ -25,10 +26,15 @@ export default function Header() {
       if (data && !error && data.length > 0) {
         setAnnouncements(data);
       } else {
-        setAnnouncements([{ id: 'default', title: 'Admissions', content: 'Admissions Open for 2026–2027 • Apply Now for Science, Commerce, and Arts Streams • Better Education for a Better World' }]);
+        setAnnouncements([{ id: 'default', title: 'Admissions', content: 'Admissions Open for 2027–28 • Apply Now for Science (PCMB, PCMC) and Commerce • Better Education for a Better World' }]);
       }
     }
+    async function fetchAdmissionLink() {
+      const { data } = await supabase.from('global_settings').select('admission_form_link').eq('id', 1).single();
+      if (data?.admission_form_link) setAdmissionLink(data.admission_form_link);
+    }
     fetchAnnouncements();
+    fetchAdmissionLink();
   }, [supabase]);
 
   const navLinks = [
@@ -48,7 +54,6 @@ export default function Header() {
       path: '#',
       dropdown: [
         { title: 'Admission Process', path: '/admissions/process' },
-        { title: 'Prospectus', path: '/admissions/prospectus' },
       ]
     },
     { title: 'Careers', path: '/careers' },
@@ -138,6 +143,12 @@ export default function Header() {
               ))}
             </ul>
           </nav>
+
+          {admissionLink && (
+            <a href={admissionLink} target="_blank" rel="noopener noreferrer" className={styles.admitBtn}>
+              Admission Form
+            </a>
+          )}
 
           {/* Mobile Menu Toggle */}
           <button

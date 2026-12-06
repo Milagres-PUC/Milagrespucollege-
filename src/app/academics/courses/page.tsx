@@ -22,7 +22,7 @@ export default async function CoursesPage() {
           ? 'Ideal for students aspiring for careers in Medicine, Engineering, Research, and Technology.' 
           : course.stream === 'Commerce' 
             ? 'Perfect for students aiming for CA, CS, MBA, Banking, and Entrepreneurship.' 
-            : 'Designed for students interested in Civil Services, Law, Journalism, and Humanities.'
+            : 'Courses offered at Milagres PU College.'
       };
     }
     acc[course.stream].combinations.push(`${course.name} (${course.description})`);

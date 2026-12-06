@@ -1,5 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  async redirects() {
+    return [
+      { source: '/admissions/prospectus', destination: '/admissions/process', permanent: false },
+    ];
+  },
   images: {
     remotePatterns: [
       {

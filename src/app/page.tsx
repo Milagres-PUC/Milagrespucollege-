@@ -1,7 +1,7 @@
 import HeroSection from '@/components/home/HeroSection';
 import AboutSection from '@/components/home/AboutSection';
 import PrincipalMessage from '@/components/home/PrincipalMessage';
-import AcademicExcellence from '@/components/home/AcademicExcellence';
+import ResultsHighlight from '@/components/home/ResultsHighlight';
 import NewsEvents from '@/components/home/NewsEvents';
 import StatsSection from '@/components/home/StatsSection';
 
@@ -11,7 +11,7 @@ export default function Home() {
       <HeroSection />
       <AboutSection />
       <PrincipalMessage />
-      <AcademicExcellence />
+      <ResultsHighlight />
       <NewsEvents />
       <StatsSection />
     </>

@@ -15,7 +15,7 @@ export default function AboutSection() {
           </p>
           <p>
             Affiliated with the State Pre-University Board and recognized by the relevant educational authorities, 
-            the college offers a wide range of programs in the fields of Arts, Science, and Commerce. 
+            the college offers a wide range of programs in the fields of Science (PCMB and PCMC) and Commerce. 
             Our curriculum is designed to blend theoretical knowledge with practical experience, 
             ensuring that students are well-prepared for both professional careers and higher studies.
           </p>

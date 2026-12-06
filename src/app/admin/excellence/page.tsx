@@ -165,7 +165,6 @@ export default function ExcellenceManagement() {
               >
                 <option value="Science">Science</option>
                 <option value="Commerce">Commerce</option>
-                <option value="Arts">Arts</option>
                 <option value="Sports">Sports</option>
                 <option value="Cultural">Cultural</option>
               </select>

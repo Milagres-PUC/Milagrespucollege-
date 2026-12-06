@@ -19,7 +19,7 @@ export default async function AcademicsPage() {
       <h1 className="section-title">Academics</h1>
       <div style={{ maxWidth: '800px', margin: '0 auto', textAlign: 'center', marginBottom: '3rem' }}>
         <p style={{ marginBottom: '1rem', lineHeight: '1.6', fontSize: '1.1rem', color: '#555' }}>
-          We offer comprehensive programs in Science, Commerce, and Arts. Our curriculum is designed to prepare students for competitive exams and higher education.
+          We offer comprehensive programs in Science (PCMB and PCMC) and Commerce. Our curriculum is designed to prepare students for competitive exams and higher education.
         </p>
       </div>
 

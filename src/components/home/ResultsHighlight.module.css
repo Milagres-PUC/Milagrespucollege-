@@ -1,0 +1,15 @@
+.section { background: #f9fafc; padding: 4.5rem 0; text-align: center; border-top: 1px solid #eaeaea; border-bottom: 1px solid #eaeaea; }
+.title { font-size: 2.2rem; font-weight: 800; color: var(--primary-dark-blue); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 2.25rem; }
+.badge {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 220px; height: 220px; border-radius: 50%;
+  background: var(--primary-dark-blue); border: 8px solid var(--primary-yellow);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+}
+.percent { color: #fff; font-size: 3.4rem; font-weight: 800; }
+.caption { margin-top: 1.75rem; font-size: 1.2rem; font-weight: 600; color: var(--primary-dark-blue); }
+@media (max-width: 768px) {
+  .title { font-size: 1.5rem; }
+  .badge { width: 180px; height: 180px; }
+  .percent { font-size: 2.7rem; }
+}

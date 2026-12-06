@@ -3,6 +3,7 @@
 import { usePathname } from 'next/navigation';
 import Header from './Header';
 import Footer from './Footer';
+import AdmissionPopup from './AdmissionPopup';
 
 export default function ClientLayoutWrapper({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -15,6 +16,7 @@ export default function ClientLayoutWrapper({ children }: { children: React.Reac
         {children}
       </main>
       {!isAdmin && <Footer />}
+      {!isAdmin && <AdmissionPopup />}
     </>
   );
 }

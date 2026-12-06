@@ -1,20 +1,7 @@
-import Link from 'next/link';
 import styles from './HeroSection.module.css';
 import HeroSlideShow from './HeroSlideShow';
-import { createClient } from '@/utils/supabase/server';
 
-export default async function HeroSection() {
-  const supabase = createClient();
-
-  const { data: settings } = await supabase.from('global_settings').select('*').eq('id', 1).single();
-  const admissionLink = settings?.admission_form_link || '#';
-
-  const { data: announcements } = await supabase
-    .from('announcements')
-    .select('*')
-    .eq('is_active', true)
-    .order('created_at', { ascending: false });
-
+export default function HeroSection() {
   return (
     <section className={styles.heroSection}>
       <div className={styles.bgWrapper}>
@@ -30,9 +17,6 @@ export default async function HeroSection() {
         </h1>
         <p className={styles.heroSubtitle}>Better Education for better world</p>
 
-        <Link href={admissionLink} target="_blank" rel="noopener noreferrer" className={`btn btn-primary ${styles.ctaBtn}`}>
-          Admission Form
-        </Link>
       </div>
 
       <div className={styles.scholarshipCards}>

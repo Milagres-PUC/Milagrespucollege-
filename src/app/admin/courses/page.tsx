@@ -155,7 +155,6 @@ export default function CoursesManagement() {
               >
                 <option value="Science">Science</option>
                 <option value="Commerce">Commerce</option>
-                <option value="Arts">Arts</option>
               </select>
               <textarea 
                 placeholder="Course Description"
