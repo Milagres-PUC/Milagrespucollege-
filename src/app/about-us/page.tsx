@@ -15,7 +15,6 @@ export default function AboutUsPage() {
     { year: '1944', event: 'Sir Mervelar Stetham permitted the opening of High School classes on 3rd April.' },
     { year: '1954', event: 'Permanent recognition accorded to the High School on 5th August.' },
     { year: '1982', event: 'Government of Karnataka upgraded the High School to a Pre-University College with a Commerce course on 5th July.' },
-    { year: '1999', event: 'Introduction of the Science stream, expanding academic offerings.' },
     { year: '2011', event: 'Admission of girls, making Milagres a fully co-educational institution.' },
   ];
 
@@ -61,17 +60,16 @@ export default function AboutUsPage() {
               </p>
               <p>
                 The Government of Karnataka upgraded the High School into a Pre-University College with a
-                Commerce course on <strong>5th July 1982</strong>, and the Science section was introduced
-                in <strong>1999</strong>. In <strong>2011</strong>, girls were admitted, making Milagres a
+                Commerce course on <strong>5th July 1982</strong>. In <strong>2011</strong>, girls were admitted, making Milagres a
                 co-educational institution.
               </p>
               <p>
                 Milagres Pre-University College, Mangalore, is a <strong>Christian Religious Minority
                 Institution</strong> run by the Catholic Board of Education of the Diocese of Mangalore and
                 is locally managed by Milagres Church, Mangalore. The institution imparts education to all
-                without distinction of caste and creed. Currently, the college offers ten sections
-                comprising <strong>HEBA, EBAC, and EBAS</strong> in Commerce, and{' '}
-                <strong>PCMB and PCMC</strong> in Science.
+                without distinction of caste and creed. Currently, the college offers Commerce
+                with the combinations <strong>HEBA, CEBA, SEBA and CSBA</strong>. The Science stream,
+                with <strong>PCMB and PCMC</strong>, is new and begins with the <strong>2027–28</strong> admissions.
               </p>
             </div>
             <AnimatedStats />

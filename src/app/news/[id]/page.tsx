@@ -25,6 +25,7 @@ export default async function NewsArticlePage({ params }: { params: { id: string
     .from('news')
     .select('*')
     .eq('id', params.id)
+    .eq('is_published', true)
     .single();
 
   if (error || !article) {

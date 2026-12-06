@@ -15,6 +15,7 @@ export default async function NewsPage() {
   const { data: news } = await supabase
     .from('news')
     .select('*')
+    .eq('is_published', true)
     .order('created_at', { ascending: false });
 
   const newsList = news || [];
