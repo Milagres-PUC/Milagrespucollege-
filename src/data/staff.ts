@@ -20,6 +20,7 @@ export const teachers: StaffMember[] = [
   { name: 'Mrs. Lidwin Fernandes', photo: '/images/staff/lidwin-fernandes.webp' },
   { name: 'Mr. Mustafa', photo: '/images/staff/mustafa.webp' },
   { name: 'Mr. Divakar Shetty', photo: '/images/staff/divakar-shetty.webp' },
+  { name: 'Miss Nowshin Banu', photo: '/images/staff/nowshin-banu.webp' },
 ];
 
 export const supportingStaff: StaffMember[] = [
