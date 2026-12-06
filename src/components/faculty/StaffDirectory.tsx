@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { principal, teachers, supportingStaff, StaffMember } from '@/data/staff';
+import Reveal from '@/components/common/Reveal';
 import styles from './StaffDirectory.module.css';
 
 function Card({ person }: { person: StaffMember }) {
@@ -28,12 +29,12 @@ export default function StaffDirectory() {
 
       <h2 className={styles.heading}>Teaching Staff</h2>
       <div className={styles.grid}>
-        {teachers.map((p) => <Card key={p.name} person={p} />)}
+        {teachers.map((p, i) => <Reveal key={p.name} delay={(i % 4) * 100}><Card person={p} /></Reveal>)}
       </div>
 
       <h2 className={styles.heading}>Supporting Staff</h2>
       <div className={styles.grid}>
-        {supportingStaff.map((p) => <Card key={p.name} person={p} />)}
+        {supportingStaff.map((p, i) => <Reveal key={p.name} delay={i * 100}><Card person={p} /></Reveal>)}
       </div>
     </>
   );

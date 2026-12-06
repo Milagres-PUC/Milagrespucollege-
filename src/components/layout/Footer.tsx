@@ -15,7 +15,7 @@ export default function Footer() {
             Our institution provides a stimulating environment to help students reach their full potential.
           </p>
           <div className={styles.socialIcons}>
-            <Link href="#" className={styles.socialIcon}><FaInstagram size={20} /></Link>
+            <a href="https://www.instagram.com/milagrespucollege/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className={styles.socialIcon}><FaInstagram size={20} /></a>
             <Link href="#" className={styles.socialIcon}><FaFacebook size={20} /></Link>
             <Link href="#" className={styles.socialIcon}><FaYoutube size={20} /></Link>
           </div>

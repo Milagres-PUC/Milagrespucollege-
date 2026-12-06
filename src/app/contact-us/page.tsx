@@ -103,6 +103,31 @@ export default function ContactPage() {
           )}
         </div>
       </div>
+
+      <div style={{ marginTop: '3.5rem' }}>
+        <h3 style={{ color: 'var(--primary-dark-blue)', marginBottom: '1rem' }}>Find Us on the Map</h3>
+        <div style={{ borderRadius: '12px', overflow: 'hidden', boxShadow: '0 4px 14px rgba(0,0,0,0.15)', border: '1px solid #e2e2e2' }}>
+          <iframe
+            title="Milagres PU College location map"
+            src="https://www.google.com/maps?q=Milagres+PU+College,+Hampankatta,+Mangaluru&output=embed"
+            width="100%"
+            height="420"
+            style={{ border: 0, display: 'block' }}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            allowFullScreen
+          />
+        </div>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Milagres+PU+College+Hampankatta+Mangaluru"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn btn-primary"
+          style={{ display: 'inline-block', marginTop: '1.25rem' }}
+        >
+          Open in Google Maps
+        </a>
+      </div>
     </div>
   );
 }

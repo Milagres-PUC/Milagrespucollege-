@@ -86,7 +86,7 @@ export default function Header() {
             </div>
           </div>
           <div className={styles.socialIcons}>
-            <Link href="#" className={styles.socialIcon}><FaInstagram size={18} /></Link>
+            <a href="https://www.instagram.com/milagrespucollege/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className={styles.socialIcon}><FaInstagram size={18} /></a>
             <Link href="#" className={styles.socialIcon}><FaFacebook size={18} /></Link>
             <Link href="#" className={styles.socialIcon}><FaYoutube size={18} /></Link>
           </div>
