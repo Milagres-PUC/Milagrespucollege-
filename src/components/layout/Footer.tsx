@@ -59,7 +59,7 @@ export default function Footer() {
         <div className="container">
           <p>© 2026 Milagres PU College. All Rights Reserved.</p>
           <p style={{ marginTop: '0.5rem', fontSize: '0.9rem' }}>
-            Developed by <a href="https://www.shwethainitiative.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary-yellow)', textDecoration: 'none', fontWeight: '500' }}>Shwetha Initiative</a>
+            Developed by <a href="https://www.shwethainitiative.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary-yellow)', textDecoration: 'none', fontWeight: '500' }}>Shwetha Initiative</a> &amp; <span style={{ color: 'var(--primary-yellow)', fontWeight: '500' }}>Milagres Tech Team</span>
           </p>
         </div>
       </div>

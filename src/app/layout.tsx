@@ -8,12 +8,14 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "Milagres PU College",
   description: "Better Education for Better World",
+  // Written after Next's own viewport tag, so this one (no initial-scale) is the one the phone uses.
+  other: { viewport: "width=1280" },
 };
 
-// Always show the full desktop layout, even on phones.
+// Always show the full desktop layout on phones, fitted exactly to the screen width.
 export const viewport: Viewport = {
   width: 1280,
-  initialScale: 0.1,
+  initialScale: undefined,
 };
 
 export default function RootLayout({
